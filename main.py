@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
-"""One-Star Reviews of Planet Earth — make.fun one-liner entry. Prints the entry."""
-LINE = "One star. Gorgeous sunsets, but the landlord ignored the climate for decades and the Wi-Fi drops in the countryside. Would not renew."
+"""One-Star Reviews of Planet Earth — make.fun one-liner entry. Prints the entry from entry.txt."""
+from pathlib import Path
+
+LINE = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8").strip()
 print(LINE)
